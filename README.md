@@ -1,8 +1,7 @@
-# WR-00 母艦フェーズA｜監査用（計画段階）
+# WR-00 母艦フェーズA｜監査用
 
-GPT等による独立監査のための公開ページです。**教材本文・販売資料・原本ZIPは含みません。**
+- 監査ハブ：https://nukuisann-tech.github.io/wr00-phaseA-review/
+- 実物（学習ホーム）：https://nukuisann-tech.github.io/wr00-phaseA-review/app/index.html
+- 試験ログ・原本対応表・差分一覧：`reports/`／スクリーンショット：`screens/`／ソース：`source-code/`
 
-- 計画書（HTML）：https://nukuisann-tech.github.io/wr00-phaseA-review/
-- 参考サイト分析：[design-reference-audit.md](design-reference-audit.md)
-
-状態：実装前・承認待ち（2026-12-01）
+販売資料・品質管理資料・原本ZIPは含みません。監査以外の目的で共有しないでください。

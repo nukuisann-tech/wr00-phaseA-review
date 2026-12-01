@@ -1,0 +1,14 @@
+{
+  "_comment": "講座テーマ。WR-00既存『言葉の編集室』トークン（04-assets/styles.css）を初期値として継承。色値は変更していない。",
+  "brand": { "name": "言葉の錬金術", "course_label": "ライティングマスター講座", "code": "WR-00" },
+  "color": {
+    "ink": "#202933",
+    "paper": "#f6f3ed",
+    "white": "#ffffff",
+    "accent": "#24567b",
+    "gold": "#785725",
+    "muted": "#50616d",
+    "line": "#d8d6d0",
+    "focus": "#a15d00"
+  }
+}

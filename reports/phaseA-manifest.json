@@ -1,0 +1,108 @@
+{
+ "course_id": "WR-00",
+ "course_version": "1.0-RC1",
+ "phase": "A",
+ "status": "review",
+ "generated": "2026-12-01T01:42:15.767Z",
+ "platform_version": "0.1.0",
+ "source_package_sha256": "e2e9fd0415b0f5f4fe572ba07c4a832db4bd950dc9b94b0b5f37e31ad02eb942",
+ "migrated_routes": {
+  "index.html": "index.html",
+  "01-course/WR-00-07.html": "learn/WR-00-07.html",
+  "03-bonuses/tools/WR-00-copy-lab.html": "lab/WR-00-copy-lab.html",
+  "03-bonuses/quick-help.html": "station/index.html",
+  "03-bonuses/index.html": "station/index.html",
+  "01-course/index.html": "index.html"
+ },
+ "not_migrated": "その他すべての原本ページ（序章・第1〜6・8〜12章・発展・総合実践・特典の各ツール・テンプレート・Excel・AI資料）",
+ "tests": {
+  "pass": 32,
+  "total": 32
+ },
+ "dist_files": [
+  {
+   "path": "assets/core.js",
+   "sha256": "9a07b27f96e09443458fd991a4569174f548e0bfc7f2e628736b8797d0df7548"
+  },
+  {
+   "path": "assets/course/scripts.js",
+   "sha256": "57352012a82c4111bfbdf9c2ec9cd3de408a5b89bc632b44871c0108f8e5fa5b"
+  },
+  {
+   "path": "assets/demo.js",
+   "sha256": "2162ac75ae00c52eacd7890f77f6b29f5d2034eda54dd2ac1c7e0e493db4fc81"
+  },
+  {
+   "path": "assets/home.js",
+   "sha256": "283e28b727e5242621fd2dfd0fc6491a2d79f1aa75e24807f4762b72f3db65d0"
+  },
+  {
+   "path": "assets/lab.js",
+   "sha256": "8ba35a2a8fd96bc559b009b704771c7cd1c2f9cf6d634b6ab2d6275da83daacd"
+  },
+  {
+   "path": "assets/plan.js",
+   "sha256": "59a50c866cab70bbda2cb4c7f0d492cb2f8f4f2774c6d3c94f569a5a66e1188c"
+  },
+  {
+   "path": "assets/platform.css",
+   "sha256": "838111b039571d0ee7626a62209c2635493a260a9f9e2caa84da7218db73f7be"
+  },
+  {
+   "path": "assets/reader.js",
+   "sha256": "5d663c59b9720afef30cbdfc3b56c9f307605c73b291f1b814369ddf7c9f086e"
+  },
+  {
+   "path": "assets/search-index.js",
+   "sha256": "9e46f3b0ed0a78e2b6676f8d92c18c2cf6b7cc7476dfa2905167b4a338a0b9c0"
+  },
+  {
+   "path": "assets/station.js",
+   "sha256": "616396b0860fd75481cccfcb9dc8f4d02d466bdf0e239b1b576e2bdc92d43571"
+  },
+  {
+   "path": "assets/tokens.css",
+   "sha256": "24cd58eb4dd6e51ed2a3d64b65cb0017acf1da5817a58c71420aa17f104ea2f9"
+  },
+  {
+   "path": "assets/unmigrated.js",
+   "sha256": "d1a1819bd27933e33fb143091c51fba24c62a2793aebb7a1c134d52f564c79b7"
+  },
+  {
+   "path": "build-info.json",
+   "sha256": "a2ef3d57293a4ae055f0d393e06b767e0bbdcc727815b0931e8fffb558c19839"
+  },
+  {
+   "path": "files/WR-00-copy-template.md",
+   "sha256": "3bf0483d084e301282dd098fa369f5cf1cee5eb90262969f52224cf503971a10"
+  },
+  {
+   "path": "index.html",
+   "sha256": "36a93e257de2c950dd83deda6bb876efbf45e7f26a49630459cbe091b5df4d8b"
+  },
+  {
+   "path": "lab/WR-00-copy-lab.html",
+   "sha256": "ee02b253c55639c647d1128ea0aba6424bd61893703ae7cc594f5c6adea587e9"
+  },
+  {
+   "path": "learn/WR-00-07.html",
+   "sha256": "9415c070402fee5c0579c043b5e6a2cf64e4db616a0b81b4315ab9da00174f5b"
+  },
+  {
+   "path": "plan/index.html",
+   "sha256": "5a23644f186e5bdd865393d0f9d473753ecff1a4ea70aaada2248100e9c33866"
+  },
+  {
+   "path": "station/index.html",
+   "sha256": "2df184c3047149c0dd979ae3025291881da8001033bc50ccf24ecbaf9a995efa"
+  },
+  {
+   "path": "system.html",
+   "sha256": "cad871e8af516febd8bba035e35bc2727725bae9ef5390115b0ff85226c45dcd"
+  },
+  {
+   "path": "unmigrated.html",
+   "sha256": "2fe29b5075e15996d41daa14d3214765cfcba77623991c90962d6fe921ffde7b"
+  }
+ ]
+}

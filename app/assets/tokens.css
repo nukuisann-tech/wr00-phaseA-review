@@ -1,0 +1,10 @@
+:root{
+--ink:#202933;--paper:#f6f3ed;--white:#ffffff;--accent:#24567b;--gold:#785725;--muted:#50616d;--line:#d8d6d0;--focus:#a15d00;
+--accent-soft:color-mix(in srgb,#24567b 10%,#ffffff);--gold-soft:color-mix(in srgb,#785725 9%,#ffffff);--line-soft:color-mix(in srgb,#d8d6d0 70%,#ffffff);
+--bg-app:var(--paper);--bg-surface:var(--white);--bg-nav:var(--paper);--text:var(--ink);--text-muted:var(--muted);--border:var(--line);--primary:var(--accent);--highlight:var(--gold);--focus-ring:var(--focus);
+--s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:64px;
+--r-s:6px;--r-m:10px;--r-l:14px;--r-pill:999px;
+--font:system-ui, -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", Meiryo, sans-serif;--reading:17px;--reading-mobile:16px;--reading-leading:1.9;--ui:14px;--note:13px;
+--h1:clamp(26px, 3.2vw, 34px);--h2:clamp(21px, 2.4vw, 25px);--h3:19px;--h4:17px;
+--sidebar:248px;--reading-w:760px;--toc:240px;--content-max:1160px;--topbar:56px;--tabbar:64px;
+}

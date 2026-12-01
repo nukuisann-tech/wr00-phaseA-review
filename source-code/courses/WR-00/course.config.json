@@ -1,0 +1,46 @@
+{
+  "course_id": "WR-00",
+  "source_root": "source/WR-00",
+  "theme": "theme.json",
+  "_comment": "講座ごとの設定。章数・レッスン数はここに書かず、原本から抽出する。migrated は新UIへ移行済みの原本パス → 新ルート。ここに無い原本パスは『未移行』として扱う。",
+  "migrated": {
+    "index.html": "index.html",
+    "01-course/WR-00-07.html": "learn/WR-00-07.html",
+    "03-bonuses/tools/WR-00-copy-lab.html": "lab/WR-00-copy-lab.html",
+    "03-bonuses/quick-help.html": "station/index.html",
+    "03-bonuses/index.html": "station/index.html",
+    "01-course/index.html": "index.html"
+  },
+  "files": {
+    "03-bonuses/worksheets/WR-00-copy-template.md": "files/WR-00-copy-template.md"
+  },
+  "pages": {
+    "chapter": {
+      "source": "01-course/WR-00-07.html",
+      "md": "01-course/WR-00-07.md",
+      "route": "learn/WR-00-07.html"
+    },
+    "lab": {
+      "source": "03-bonuses/tools/WR-00-copy-lab.html",
+      "route": "lab/WR-00-copy-lab.html",
+      "chapter": "07"
+    },
+    "station": {
+      "cases": "03-bonuses/quick-help.md",
+      "cases_html": "03-bonuses/quick-help.html",
+      "bonus_index": "03-bonuses/index.md"
+    },
+    "plan": {
+      "roadmap": "03-bonuses/index.md"
+    },
+    "home": {
+      "skill_map": "01-course/skill-map.md"
+    }
+  },
+  "home_help_shortcuts": [
+    "01",
+    "05",
+    "11",
+    "17"
+  ]
+}

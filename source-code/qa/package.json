@@ -1,0 +1,1 @@
+{"name":"wr00-phasea-qa","private":true,"type":"module","dependencies":{"axe-core":"^4.10.3","playwright":"^1.63.0"}}

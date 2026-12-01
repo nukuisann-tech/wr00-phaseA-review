@@ -1,0 +1,23 @@
+{
+  "_comment": "講座に依存しない基本トークン。色は各講座の theme.json から入り、意味トークン(semantic)は色名を参照する。build/render.mjs が tokens.css を生成する。",
+  "space": { "1": "4px", "2": "8px", "3": "12px", "4": "16px", "5": "24px", "6": "32px", "7": "48px", "8": "64px" },
+  "radius": { "s": "6px", "m": "10px", "l": "14px", "pill": "999px" },
+  "font": {
+    "family": "system-ui, -apple-system, \"Hiragino Sans\", \"Hiragino Kaku Gothic ProN\", \"Yu Gothic UI\", \"Yu Gothic\", Meiryo, sans-serif",
+    "reading": "17px", "reading_mobile": "16px", "reading_leading": "1.9",
+    "ui": "14px", "note": "13px",
+    "h1": "clamp(26px, 3.2vw, 34px)", "h2": "clamp(21px, 2.4vw, 25px)", "h3": "19px", "h4": "17px"
+  },
+  "layout": { "sidebar": "248px", "reading": "760px", "toc": "240px", "content_max": "1160px", "topbar": "56px", "tabbar": "64px" },
+  "semantic": {
+    "bg-app": "paper",
+    "bg-surface": "white",
+    "bg-nav": "paper",
+    "text": "ink",
+    "text-muted": "muted",
+    "border": "line",
+    "primary": "accent",
+    "highlight": "gold",
+    "focus-ring": "focus"
+  }
+}

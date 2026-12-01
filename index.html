@@ -1,207 +1,65 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>WR-00 母艦フェーズA計画</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>WR-00 母艦フェーズA 監査ハブ</title>
 <style>
-/* VOICE work: 監査に耐える設計提案書
-   IDEA 専門書の「編集設計書」：本文、ゲラ、台割
-   PICTURE 代表5画面のワイヤーフレーム（台割）を横一列に
-   COLOUR 白地、墨 #1d2530、藍 #24567b（WR-00既存トークン）、金 #785725 少量
-   TYPE system sans（日本語）
-   LAYOUT 上部に結論と承認依頼、次に5画面ワイヤー、以下本文1カラム＋表 */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121519);--ink:light-dark(#1d2530,#e6e9ec);--muted:light-dark(#55636e,#9aa6b0);--line:light-dark(#dfe2e5,#2c333a);--soft:light-dark(#f4f6f8,#1a1f25);--ac:light-dark(#24567b,#7fb0d6);--gold:light-dark(#785725,#d2ac6d);--warn:light-dark(#8a3b12,#f0a37a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;overflow-x:clip;margin:0}
-.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1080px;margin:0 auto}
-.text{max-width:820px}
-h1{font-size:clamp(28px,4vw,40px);line-height:1.25;letter-spacing:-.01em;margin:0 0 12px}
-h2{font-size:24px;line-height:1.4;margin:48px 0 12px;padding-top:24px;border-top:1px solid var(--line)}
-h3{font-size:18px;margin:28px 0 8px;color:var(--ac)}
-p{margin:0 0 12px}
-.lead{font-size:18px}
-.ask{border:1px solid var(--ac);border-radius:10px;padding:16px 20px;background:var(--soft);margin:20px 0}
-.ask b{color:var(--ac)}
-.meta{color:var(--muted);font-size:14px}
-.scroll{overflow-x:auto;margin:12px 0 20px}
-table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}
-th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
-th{background:var(--soft);font-weight:700;white-space:nowrap}
-code{font-size:13px;background:var(--soft);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
-pre{background:var(--soft);padding:14px;border-radius:8px;font-size:13px;line-height:1.6;overflow-x:auto}
-.ng{color:var(--warn);font-weight:700}
-.ok{color:var(--ac);font-weight:700}
-ul,ol{padding-left:1.3em;margin:0 0 12px}li{margin:4px 0}
-.wf{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:20px 0 8px}
-.scr{border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);font-size:12px;line-height:1.4;display:flex;flex-direction:column;gap:6px}
-.scr h4{margin:0 0 4px;font-size:14px;color:var(--ink)}
-.bx{background:var(--soft);border-radius:5px;padding:6px 7px;color:var(--muted)}
-.bx.p{background:var(--ac);color:#fff}
-.bx.g{border:1px dashed var(--gold);background:transparent;color:var(--gold)}
-.row{display:flex;gap:5px}.row .bx{flex:1}
-.cap{font-size:13px;color:var(--muted)}
-.swatch{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
-.sw{display:flex;align-items:center;gap:8px;font-size:13px;border:1px solid var(--line);border-radius:8px;padding:6px 10px}
-.sw i{width:22px;height:22px;border-radius:5px;display:inline-block;border:1px solid var(--line)}
-@media(max-width:900px){.wf{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.wf{grid-template-columns:1fr}table{font-size:13px}th,td{padding:6px 5px}th{white-space:normal}}
-</style>
+:root{--ink:#202933;--paper:#f6f3ed;--accent:#24567b;--gold:#785725;--muted:#50616d;--line:#e3e1dc}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:var(--ink);font:16px/1.75 system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif}
+.w{max-width:1120px;margin:0 auto;padding:32px max(4vw,16px) 64px}a{color:var(--accent)}
+h1{font-size:clamp(26px,3.4vw,36px);line-height:1.3;margin:0 0 8px}h2{font-size:21px;margin:40px 0 12px;padding-top:20px;border-top:1px solid var(--line)}h3{font-size:16px;margin:18px 0 6px}
+.lead{font-size:17px;max-width:820px}.meta{color:var(--muted);font-size:14px}
+.box{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fff}.gold{border-color:var(--gold);background:#faf6ee}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}
+.links a{display:block;border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none;font-weight:700;background:var(--paper);color:var(--ink)}
+.links a small{display:block;font-weight:500;color:var(--muted);font-size:12px;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.6}th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{background:var(--paper)}
+.ok{color:var(--accent);font-weight:800}.ng{color:#a12a12;font-weight:800}
+.shots{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:14px;align-items:start;margin:10px 0 26px}
+.shots img{width:100%;border:1px solid var(--line);border-radius:8px;display:block}
+.shots figcaption{font-size:12px;color:var(--muted);margin-top:4px}
+ol li,ul li{margin:6px 0}
+@media(max-width:700px){.shots{grid-template-columns:1fr 1fr}.shots figure:first-child{grid-column:1/-1}}
+</style></head><body><div class="w">
+<p class="meta">WR-00 ライティングマスター講座｜教育プラットフォーム母艦 フェーズA｜監査・承認用｜2026-12-01</p>
+<h1>代表5画面を実教材で実装しました（監査待ち）</h1>
+<p class="lead">複数講座に横展開できる母艦（共通デザインシステム＋講座データ分離）を作り、学習ホーム・第7章・演習ラボ・実践支援・行動管理の5画面を実際の教材で動く状態にしました。全ページ移行・決済・配信は行っていません。</p>
+<div class="box gold"><b>自動試験 32/32 PASS</b>：第7章とラボの本文は原本HTMLと全文一致（DOM抽出比較）、MD原稿の全ブロックを含有、表466セル一致、演習の判定・計算・保存・クイズは同一入力で原本と同一結果、原本173ファイルのハッシュ不変。</div>
 
-</head><body>
-<div class="band"><div class="wrap">
-<p class="meta">WR-00 ライティングマスター講座｜フェーズA（母艦・共通デザインシステム）／計画書 v1.0／2026-12-01／作成：Claude Code（Plan段階・実装前）／<b>内部レビュー用。教材本文は含まない</b></p>
-<h1>教育プラットフォーム母艦 フェーズA 実装計画</h1>
-<p class="lead text">将来ほかの講座にも流用できる「教材データ」と「デザインシステム」を分離した母艦を作り、代表5画面だけを実教材（第7章ほか）でローカル試作する計画です。全60レッスンの移行・公開・決済・配信は行いません。</p>
-<div class="ask text"><b>承認をお願いしたい事項（3点）</b><br>① 技術構成：依存ゼロの静的サイト＋Node標準ライブラリのビルドスクリプト（§5）／② 原本差異2件の扱い（§5.4）／③ 実装後の監査URLに教材のスクリーンショットを載せてよいか（§7.4）</div>
+<h2>実物を見る</h2>
+<p class="meta">どの画面も、右上（スマホは上部）の検索・下部タブで行き来できます。学習ホームの「デモ状態で表示」を押すと、架空の学習記録（デモと明示）で進捗表示を確認できます。</p>
+<div class="links"><a href="app/index.html">学習ホーム<small>https://nukuisann-tech.github.io/wr00-phaseA-review/app/index.html</small></a><a href="app/learn/WR-00-07.html">長文教材（第7章）<small>https://nukuisann-tech.github.io/wr00-phaseA-review/app/learn/WR-00-07.html</small></a><a href="app/lab/WR-00-copy-lab.html">演習ラボ<small>https://nukuisann-tech.github.io/wr00-phaseA-review/app/lab/WR-00-copy-lab.html</small></a><a href="app/station/index.html">実践支援ステーション<small>https://nukuisann-tech.github.io/wr00-phaseA-review/app/station/index.html</small></a><a href="app/plan/index.html">行動管理<small>https://nukuisann-tech.github.io/wr00-phaseA-review/app/plan/index.html</small></a><a href="app/system.html">デザインシステム（部品見本）<small>https://nukuisann-tech.github.io/wr00-phaseA-review/app/system.html</small></a></div>
 
-<div class="wf" aria-label="代表5画面のワイヤーフレーム">
-<div class="scr"><h4>1 学習ホーム</h4><div class="bx p">今日の次の一歩（1件）</div><div class="bx">前回の続き：第7章 07-03</div><div class="row"><div class="bx">進捗</div><div class="bx">連続日数</div></div><div class="bx">12章マップ（実タイトル）</div><div class="bx">困ったら：逆引き</div></div>
-<div class="scr"><h4>2 長文教材 第7章</h4><div class="row"><div class="bx">目次</div><div class="bx" style="flex:3">本文（全文）<br>表・例・演習・解答</div></div><div class="bx">読了位置／レッスン完了</div><div class="bx">← 第6章｜第8章 →</div></div>
-<div class="scr"><h4>3 演習ラボ</h4><div class="bx">設定（読者・段階）</div><div class="bx">A／B／C を選ぶ</div><div class="bx p">判定→結果→理由</div><div class="bx">再挑戦・記録・TXT</div></div>
-<div class="scr"><h4>4 実践支援</h4><div class="bx">検索：困りごと</div><div class="bx">カテゴリ 6分類</div><div class="bx">31ケース：最初の行動・終了条件</div><div class="bx g">未移行ツール→原本へ</div></div>
-<div class="scr"><h4>5 行動管理</h4><div class="bx p">今日のタスク</div><div class="bx">90日・13週ロードマップ</div><div class="bx">次回の再開メモ</div><div class="bx">保存・書き出し・リセット</div></div>
-</div>
-<p class="cap">台割（ワイヤーフレーム）。各画面の文言は原本から引用する実データで構成し、デモ値は「デモ」と明示する。</p>
-
-<div class="text">
-
-<h2>1. 参考サイトの分析結果</h2>
-<p>各URLを取得し本文・構造を分析しました。<b>ブラウザーでの実画面キャプチャ、ログイン後の画面は未確認</b>です。余白・色の実測値は取っていません。詳細はローカルの <code>phaseA/design-reference-audit.md</code>。</p>
-<div class="scroll"><table>
-<tr><th>サイト</th><th>可否</th><th>確認できた設計の核</th><th>採用</th><th>採用しない</th></tr>
-<tr><td>Linear（デザイン解説・2026-03-12更新）</td><td class="ok">可</td><td>「獲得していない注目を奪い合わない」。ナビを一段暗く、罫線は柔らかく（構造は感じさせ、見せない）、装飾アイコン削減、彩度を抑えたグレー、トークンをJSONで管理</td><td>主作業を主役にする階層、罫線の弱化、トークンJSON化、全画面でヘッダー・操作位置を固定</td><td>ダーク基調、固有アイコン・配色</td></tr>
-<tr><td>GitBook（docs・構造ガイド）</td><td class="ok">可</td><td>目的から入る入口、主CTAと副CTA、H1〜H4の一貫、下位は最大2階層、ページ内目次、横断検索、重要情報はテキストで、Diátaxis 4分類</td><td>長文の目次・見出し規則、浅い階層、章末の次導線</td><td>製品の配色・ロゴ</td></tr>
-<tr><td>Codecademy（ヘルプ2記事）</td><td class="ng">不可 403</td><td>未確認</td><td>—</td><td>未確認のため根拠に使わない</td></tr>
-<tr><td>Brilliant（about・トップ）</td><td class="ok">可</td><td>1レッスン1概念、先に問う、即時の個別フィードバック、低リスクの練習、段階的ヒント、「習得済み／要復習」の並置。Streaks・Leaguesあり</td><td>選ぶ→結果→理由→再挑戦、習得／要復習の表示</td><td>リーグ・XP、対話AIチューター</td></tr>
-<tr><td>Notion Help</td><td class="ok">可</td><td>冒頭検索、「人気トピック」と「用途別」の2軸、左に階層カテゴリ、「解決しない場合」の次導線</td><td>実践支援ステーションの検索＋2軸入口</td><td>イラスト・UI複製</td></tr>
-<tr><td>Readwise Reader</td><td class="ok">可（LP）</td><td>集中読書、キーボード読書、ハイライトが第一級、全文検索、Markdown書き出し、Daily Review</td><td>集中読書モード、キーボード移動、読了位置の復元</td><td>ハイライト・同期・AI（未実装を実装済み表示しない）</td></tr>
-<tr><td>Mailchimp Style Guide</td><td class="ok">可（トップ）</td><td>用途別トピック、全体検索、セクション目次常設</td><td>将来の技法辞典の構造</td><td>文章・イラスト（CC BY-NC）</td></tr>
-</table></div>
-<p><b>Codecademyの補完：</b>依頼者スクリーンショットは未受領です。学習ホームはBrilliant・GitBookの確認済み原理で設計し、Codecademy由来の要素は入れません。スクショを <code>reference-images/</code> に置いてもらえれば、実装前に追記します。</p>
-
-<h2>2. 採用するデザイン原理（7つ）</h2>
+<h2>確認・判断してほしいこと</h2>
 <ol>
-<li><b>主作業が主役、案内は一段下げる</b>（Linear）：本文・演習・タスクが最もコントラストが高く、ナビは淡色。</li>
-<li><b>画面ごとに「次の一手」は1つ</b>（GitBook主副CTA）：主ボタンは各画面1個まで。</li>
-<li><b>浅い階層＋常に現在地</b>（GitBook）：講座 › 章 › レッスンの3段まで。パンくずと目次の現在位置ハイライト。</li>
-<li><b>問う→試す→結果→理由→再挑戦</b>（Brilliant）：正誤は色だけで示さず文言を併記（既存ルール）。</li>
-<li><b>検索と2軸の入口</b>（Notion）：「症状から」「カテゴリから」。結果なしの時に次の行動を出す。</li>
-<li><b>読むことに集中できる紙面</b>（Readwise）：本文幅は約40字×行、行間1.9、読了位置の自動復元。</li>
-<li><b>正直なUI</b>（WR-00独自）：未移行・デモ・未検証・端末内保存の限界を画面上で明示。ゲーム要素は「連続日数」と「完了チェック」程度に抑える。</li>
+<li><b>原本の差異D2</b>：第7章・ラボのHTMLフッターは「制作版 v0.7・制作本部レビュー前」、パッケージは v1.0-RC1。今は両方を併記しています。どちらを正としますか。</li>
+<li><b>原本の差異D1</b>：第7章HTMLにはMD原稿にない4節（コピー比較ラボ8ケース／A/B比較／設計ワーク／理解度チェック）があります。操作部はHTMLを正本として扱いました。この扱いでよいか。</li>
+<li><b>このURLの公開範囲</b>：GPT監査のため、第7章とコピー比較ラボの全文が公開URLに載っています（検索除外設定のみ、認証なし）。監査後に非公開化・削除しますか。</li>
+<li><b>「今日の次の一歩」の優先順位</b>：①行動管理の開始日がある→今日の週のタスク、②なければ前回の続き、③どちらもなければ開始日の設定、の順にしています。</li>
+<li><b>演習ラボの表示</b>：既定は全ケース一覧、「1ケースずつ表示」で1問ずつに切り替え。既定を1問ずつにするか。</li>
+<li><b>ゲーム要素の強さ</b>：今は「今週の学習日」と完了チェックのみ（リーグ・ポイントなし）。物足りなければ「連続日数」などを追加できます。</li>
+<li><b>許可を求める表示上の差異P1〜P8</b>（文字は変えていない）：<a href="https://github.com/nukuisann-tech/wr00-phaseA-review/blob/main/reports/diff-and-gaps.md">差分・欠落一覧</a>を確認してください。</li>
 </ol>
 
-<h2>3. デザインシステム案</h2>
-<p>WR-00既存の「言葉の編集室」トークンを初期値として継承し、意味トークン（用途名）を1層追加して講座ごとに差し替え可能にします。<b>色値は既存のまま変えません。</b></p>
-<div class="swatch">
-<span class="sw"><i style="background:#202933"></i>ink #202933</span><span class="sw"><i style="background:#f6f3ed"></i>paper #f6f3ed</span><span class="sw"><i style="background:#24567b"></i>accent #24567b</span><span class="sw"><i style="background:#785725"></i>gold #785725</span><span class="sw"><i style="background:#50616d"></i>muted #50616d</span><span class="sw"><i style="background:#d8d6d0"></i>line #d8d6d0</span><span class="sw"><i style="background:#a15d00"></i>focus #a15d00</span>
-</div>
-<div class="scroll"><table>
-<tr><th>層</th><th>内容</th></tr>
-<tr><td>基本トークン</td><td>上記7色＋白。余白は8px単位（4/8/12/16/24/32/48/64）。角丸 6/10/14。影は使わず罫線と面で区切る</td></tr>
-<tr><td>意味トークン</td><td><code>--surface-reading</code>（本文紙面）、<code>--nav-quiet</code>、<code>--state-done/-todo/-review/-unmigrated/-demo</code> 等。講座テーマは <code>themes/WR-00.json</code> で差し替え</td></tr>
-<tr><td>文字</td><td>日本語システムフォント（外部フォントなし＝オフライン維持）。本文17px（スマホ16px）/行間1.9/本文最大幅760px。見出し 32/24/20/17、UI 14、注記 13（13px未満は使わない）</td></tr>
-<tr><td>ダーク</td><td>既存にないため今回は<b>作らない</b>（未検証のものを増やさない）。トークン構造だけ用意</td></tr>
-<tr><td>共通部品（18）</td><td>AppShell（ヘッダー・サイドナビ・モバイル下部ナビ）、パンくず、本文レイアウト、ページ内目次（スマホはシート）、検索、カード、進捗（バー・リング・週グリッド）、比較表（局所横スクロール）、注意ボックス、演習パネル、解答展開（details、全文展開可）、入力欄、保存通知、空状態、エラー、未移行バッジ、デモバッジ、前後ナビ</td></tr>
-<tr><td>操作の約束</td><td>標準HTML要素、44px以上のタップ領域、focus-visible、prefers-reduced-motion、色だけで状態を示さない、WCAG 2.2 AA目標</td></tr>
-</table></div>
+<h2>画面（デモ状態）</h2>
+<h3>学習ホーム</h3><div class="shots"><figure style="margin:0"><img loading="lazy" src="screens/01-home-pc-demo.png" alt="学習ホーム PC 1440px"><figcaption>PC 1440px</figcaption></figure><figure style="margin:0"><img loading="lazy" src="screens/01-home-sp-demo.png" alt="学習ホーム スマホ 390px"><figcaption>スマホ 390px</figcaption></figure></div><h3>長文教材（第7章）</h3><div class="shots"><figure style="margin:0"><img loading="lazy" src="screens/02-chapter7-pc-demo.png" alt="長文教材（第7章） PC 1440px"><figcaption>PC 1440px</figcaption></figure><figure style="margin:0"><img loading="lazy" src="screens/02-chapter7-sp-demo.png" alt="長文教材（第7章） スマホ 390px"><figcaption>スマホ 390px</figcaption></figure></div><h3>演習ラボ</h3><div class="shots"><figure style="margin:0"><img loading="lazy" src="screens/03-lab-pc-demo.png" alt="演習ラボ PC 1440px"><figcaption>PC 1440px</figcaption></figure><figure style="margin:0"><img loading="lazy" src="screens/03-lab-sp-demo.png" alt="演習ラボ スマホ 390px"><figcaption>スマホ 390px</figcaption></figure></div><h3>実践支援ステーション</h3><div class="shots"><figure style="margin:0"><img loading="lazy" src="screens/04-station-pc-demo.png" alt="実践支援ステーション PC 1440px"><figcaption>PC 1440px</figcaption></figure><figure style="margin:0"><img loading="lazy" src="screens/04-station-sp-demo.png" alt="実践支援ステーション スマホ 390px"><figcaption>スマホ 390px</figcaption></figure></div><h3>行動管理</h3><div class="shots"><figure style="margin:0"><img loading="lazy" src="screens/05-plan-pc-demo.png" alt="行動管理 PC 1440px"><figcaption>PC 1440px</figcaption></figure><figure style="margin:0"><img loading="lazy" src="screens/05-plan-sp-demo.png" alt="行動管理 スマホ 390px"><figcaption>スマホ 390px</figcaption></figure></div>
+<p class="meta">初回訪問時（記録なし）とタブレット768pxの画像も <a href="https://github.com/nukuisann-tech/wr00-phaseA-review/tree/main/screens">screens/</a> にあります（ファイル名 -pc / -tablet / -sp、-demo 付きがデモ状態）。</p>
 
-<h2>4. 代表5画面の情報設計</h2>
-<h3>4.1 学習ホーム（課題：今日やることが5秒で分かる）</h3>
-<ul><li>最上段：<b>今日の次の一歩</b>（行動管理の未完了先頭）と<b>前回の続き</b>（最後に開いたレッスンと読了位置）。初回は「序章から」を表示。</li>
-<li>進捗：必修12章60レッスンの完了数（端末内の実状態）。未操作時は0で、架空の進捗は出さない。</li>
-<li>12章マップ：<code>skill-map.md</code> の実タイトル・完成物・ラボ。第7章のみ「新UI」、他は「未移行：旧教材で開く」。</li>
-<li>入口：実践支援（31の困りごと）、行動管理、特典。</li></ul>
-<h3>4.2 長文教材＝第7章（課題：迷子にならず、中断位置から再開）</h3>
-<ul><li>原本 <code>01-course/WR-00-07.html</code> の <code>&lt;article&gt;</code> 本文を<b>改変せず</b>取り込み（表・例・コピー比較ケース・指標計算・ワーク・クイズ・details解答を含む）。</li>
-<li>PC：左に章ナビ（5レッスン＋章末実践）、中央本文、右に「このページ内」目次（h3まで）。スマホ：上部の現在地バー→タップで目次シート。</li>
-<li>レッスン単位（WR-00-07-01〜05）の完了ボタン、読了位置の自動保存、前後章リンク（第6・8章は旧教材へ）。</li>
-<li>集中読書モード（ナビを隠す）。解答は折りたたむが「すべて展開」ボタンで全文表示可能。</li></ul>
-<h3>4.3 演習ラボ（課題：選ぶ→結果→理由→再挑戦が1画面）</h3>
-<ul><li>対象：<code>03-bonuses/tools/WR-00-copy-lab.html</code>（独立版コピー比較ラボ）。既存の判定ロジック・設問・診断文・保存・TXT書き出しを維持。</li>
-<li>新UIで状態を可視化：未回答 → 選択中 → 判定済み（推奨と一致／別案が適合＋理由）→ 再挑戦。ケースの進み具合を上部に表示。</li>
-<li>既存挙動は旧ラボと同一入力で照合（AT04・AT05）。</li></ul>
-<h3>4.4 実践支援ステーション（課題：困りごとから30秒で最初の行動）</h3>
-<ul><li>データ：<code>quick-help.md</code> の31ケース（番号・症状・カテゴリ・目安分・最初の行動・終了条件・対応ツール）を原文のまま構造化。</li>
-<li>検索（症状・本文の部分一致）＋カテゴリ6分類＋目安時間の絞り込み。結果なしの時は「近いカテゴリ」と「迷ったら01」を提示。</li>
-<li>特典一覧（15ツール・14記入シート・Excel・AI指示書）。新UI移行済みはコピー比較ラボのみ、他は「未移行：旧教材で開く」。</li></ul>
-<h3>4.5 行動管理（課題：今日のタスクを完了し、次回の再開位置が残る）</h3>
-<ul><li>データ：<code>03-bonuses/index.md</code> の「最初の7日間」と「90日間の自走ロードマップ（13週）」を原文のまま。</li>
-<li>開始日を入力 → 今日が何日目か算出 → 今日のタスク表示。週ごとの成果物・終了条件・復習章をチェック。</li>
-<li>再開メモ（次回はここから）、端末内保存、TXT書き出し、確認付きリセット。保存の限界（ブラウザー・オリジン依存）を明示。</li>
-<li>新規機能（日数計算・チェック）は<b>ローカル試作</b>と明記。初期表示にデモ値を入れる場合は「デモ」バッジ。</li></ul>
+<h2>試験結果（32/32）</h2>
+<div class="scroll"><table><tr><th>ID</th><th>試験</th><th>結果</th><th>詳細</th></tr><tr><td>A1-1</td><td>第7章：本文テキスト全文一致（DOM抽出・空白正規化のみ）</td><td class="ok">PASS</td><td style="font-size:12px">22978文字一致</td></tr><tr><td>A1-2</td><td>第7章：要素数一致（見出し・段落・表・セル・解答・設問・入力・ボタン等26種）</td><td class="ok">PASS</td><td style="font-size:12px">{&quot;h2&quot;:12,&quot;h3&quot;:49,&quot;h4&quot;:0,&quot;p&quot;:192,&quot;li&quot;:32,&quot;table&quot;:21,&quot;tr&quot;:141,&quot;th&quot;:77,&quot;td&quot;:389,&quot;details&quot;:18,&quot;summary&quot;:18,&quot;fieldset&quot;:13,&quot;legend&quot;:13,&quot;input&quot;:46,&quot;textarea&quot;:10,&quot;select&quot;:0,&quot;button&quot;:23,&quot;fo</td></tr><tr><td>A1-3</td><td>第7章：表のセル単位一致（21表）</td><td class="ok">PASS</td><td style="font-size:12px">466セル</td></tr><tr><td>A1-4</td><td>第7章：原本ID・演習の正答/解説/保存キー属性の一致</td><td class="ok">PASS</td><td style="font-size:12px">id 42件・属性 24件</td></tr><tr><td>A2-1</td><td>コピー比較ラボ：本文テキスト全文一致（DOM抽出・空白正規化のみ）</td><td class="ok">PASS</td><td style="font-size:12px">2533文字一致</td></tr><tr><td>A2-2</td><td>コピー比較ラボ：要素数一致（見出し・段落・表・セル・解答・設問・入力・ボタン等26種）</td><td class="ok">PASS</td><td style="font-size:12px">{&quot;h2&quot;:3,&quot;h3&quot;:8,&quot;h4&quot;:0,&quot;p&quot;:50,&quot;li&quot;:0,&quot;table&quot;:2,&quot;tr&quot;:9,&quot;th&quot;:13,&quot;td&quot;:14,&quot;details&quot;:10,&quot;summary&quot;:10,&quot;fieldset&quot;:8,&quot;legend&quot;:8,&quot;input&quot;:31,&quot;textarea&quot;:10,&quot;select&quot;:0,&quot;button&quot;:21,&quot;form&quot;:1,&quot;lab</td></tr><tr><td>A2-3</td><td>コピー比較ラボ：表のセル単位一致（2表）</td><td class="ok">PASS</td><td style="font-size:12px">27セル</td></tr><tr><td>A2-4</td><td>コピー比較ラボ：原本ID・演習の正答/解説/保存キー属性の一致</td><td class="ok">PASS</td><td style="font-size:12px">id 31件・属性 19件</td></tr><tr><td>A3</td><td>第7章：MD原稿670ブロックが新UI本文に含まれる</td><td class="ok">PASS</td><td style="font-size:12px">すべて含有</td></tr><tr><td>A4</td><td>第7章：HTMLのみに存在する節を特定（差異D1の記録）</td><td class="ok">PASS</td><td style="font-size:12px">コピー比較ラボ｜8ケース / A/B比較シミュレーター / 訴求・コピー設計ワーク / 理解度チェック｜5問</td></tr><tr><td>B1</td><td>実践支援：逆引き31ケースを原文（MD）どおり表示（カード31枚）</td><td class="ok">PASS</td><td style="font-size:12px"></td></tr><tr><td>B2</td><td>実践支援：31ケースの本文がHTML版 quick-help.html とも一致</td><td class="ok">PASS</td><td style="font-size:12px">MD・HTMLとも一致</td></tr><tr><td>B3</td><td>行動管理：90日ロードマップ13週・最初の7日間7日を原文どおり表示</td><td class="ok">PASS</td><td style="font-size:12px"></td></tr><tr><td>B4</td><td>学習ホーム：必修12章の実タイトル・完成物・序章・総合実践を表示（レッスン索引60件）</td><td class="ok">PASS</td><td style="font-size:12px"></td></tr><tr><td>C1</td><td>lab/WR-00-copy-lab.html：コピー比較ケースの判定・診断展開・再挑戦（全選択肢＋未選択）が原本と同一</td><td class="ok">PASS</td><td style="font-size:12px">40操作 / errors </td></tr><tr><td>C2</td><td>learn/WR-00-07.html：コピー比較ケースの判定・診断展開・再挑戦（全選択肢＋未選択）が原本と同一</td><td class="ok">PASS</td><td style="font-size:12px">40操作 / errors </td></tr><tr><td>C3</td><td>lab/WR-00-copy-lab.html：A/B比較（初期値・分母0・不正・空欄・上限・小数・逆転・リセット）が原本と同一、NaN/Infinityなし</td><td class="ok">PASS</td><td style="font-size:12px">初期値:入力した仮データを計算しました。|クリック率と表示あたり購入率の大小が逆転しています。期待と遷移先の一致、対象、割付、測定条件を確認しましょう。 率の大小だけで勝敗や統計的有意差は断定できません。|6%|10%|0.6%|59,760|10%|4%|0.4%|39,840 / 分母0:入力した仮データを計算しました。|分母が0の指標は算出不能です。ゼ</td></tr><tr><td>C4</td><td>learn/WR-00-07.html：A/B比較（初期値・分母0・不正・空欄・上限・小数・逆転・リセット）が原本と同一、NaN/Infinityなし</td><td class="ok">PASS</td><td style="font-size:12px">初期値:入力した仮データを計算しました。|クリック率と表示あたり購入率の大小が逆転しています。期待と遷移先の一致、対象、割付、測定条件を確認しましょう。 率の大小だけで勝敗や統計的有意差は断定できません。|6%|10%|0.6%|59,760|10%|4%|0.4%|39,840 / 分母0:入力した仮データを計算しました。|分母が0の指標は算出不能です。ゼ</td></tr><tr><td>C5</td><td>設計ワーク：保存→再読込で復元→TXT書き出し内容一致→確認付き消去（本文側と保存キー共有）</td><td class="ok">PASS</td><td style="font-size:12px">10欄 / WR-00-copy-work.txt / 317文字</td></tr><tr><td>C6</td><td>第7章 理解度チェック：全問正解・一部正解・未回答・やり直しが原本と同一</td><td class="ok">PASS</td><td style="font-size:12px">all:5/5問正解（未回答0問）。解説を読んで章末課題へ。正解。注目は単なる刺激ではなく、読者が自分との関係を理解する</td></tr><tr><td>C7</td><td>レッスン完了の保存・再読込で維持／読了位置の保存→ホーム「前回の続き」→続きの位置へ移動</td><td class="ok">PASS</td><td style="font-size:12px">完了=true / ホーム完了数=1 / 前回=第7章｜コピーライティング｜WR-00-07-03 キャッチコピーと見出し / 再開後のsec-4位置=15px</td></tr><tr><td>C8</td><td>長文教材：解答・補足を全件展開（折りたたみ内も全文閲覧可）／集中モード</td><td class="ok">PASS</td><td style="font-size:12px">details全件open=true</td></tr><tr><td>C9</td><td>実践支援：検索・カテゴリ・時間の絞り込み・該当なし表示・クリア・強調表示（件数は原文データから算出した期待値と照合）</td><td class="ok">PASS</td><td style="font-size:12px">期待 {&quot;ai&quot;:5,&quot;cat&quot;:6,&quot;min10&quot;:2,&quot;catMin&quot;:0} / AI=5 / 執筆かつ10分以内=0 / 該当なし=0(空状態true) / 全件=31 / 執筆=6 / 10分以内=2 / 強調=2</td></tr><tr><td>C10</td><td>行動管理：今日から開始→1日目のタスク→チェック・メモの保存と再読込→TXT書き出し→ホームの次の一歩→確認付きリセット→未入力の開始日を拒否</td><td class="ok">PASS</td><td style="font-size:12px">day=1日目 / 次の一歩=今日の次の一歩｜1日目・第1週 / TXT 1278文字</td></tr><tr><td>C11</td><td>検索パレット：/ で開く→「CTA」で結果→Enterで移動→Ctrl+K→該当なし表示</td><td class="ok">PASS</td><td style="font-size:12px">結果12件 → learn/WR-00-07.html#sec-5</td></tr><tr><td>C12</td><td>デモ表示：常にデモと明示、架空記録は実記録へ保存しない、終了で実記録に戻る</td><td class="ok">PASS</td><td style="font-size:12px">デモ完了数=32 / 終了後=5レッスン中 0 完了</td></tr><tr><td>D1</td><td>横はみ出しなし（7画面 × 390/768/1440px ＋ 200%ズーム相当）</td><td class="ok">PASS</td><td style="font-size:12px">全件OK</td></tr><tr><td>D2</td><td>キーボード：Tab移動でフォーカス表示（5画面×25回、125要素）</td><td class="ok">PASS</td><td style="font-size:12px"></td></tr><tr><td>D3</td><td>axe-core（WCAG 2.2 AA 自動検査）重大・深刻な違反なし</td><td class="ok">PASS</td><td style="font-size:12px">重大なし</td></tr><tr><td>E1</td><td>リンク切れなし（dist内HTML 7件の全href・ページ内アンカー）</td><td class="ok">PASS</td><td style="font-size:12px">全件OK</td></tr><tr><td>E2</td><td>内部資料（02-sales・05-quality・manifest・ZIP・価格案）を公開物に含まない</td><td class="ok">PASS</td><td style="font-size:12px">なし</td></tr><tr><td>E3</td><td>原本173ファイルのSHA-256が固定時と一致（原本無改変）</td><td class="ok">PASS</td><td style="font-size:12px">全件一致</td></tr></table></div>
 
-<h2>5. 技術構成・教材データ管理</h2>
-<h3>5.1 推奨構成（第一候補）</h3>
-<p><b>依存ゼロの静的サイト＋Node標準ライブラリのビルドスクリプト。</b>理由：原本がオフライン設計の静的HTML／外部依存を増やすと監査と長期保守が重くなる／ローカル <code>python3 -m http.server</code> で確認できる。検証用にのみ Playwright（開発依存）を使います。</p>
-<p>第二候補：Astro（コンポーネント管理が楽だが依存とビルド工程が増える）。データとデザインを分離しておくので、後から移行可能です。非推奨：React SPA（本文がJS依存になり、全文検証・印刷・オフラインが弱くなる）。</p>
-<pre>phaseA/
-  source/WR-00/          原本（ZIP解凍・読み取り専用・SHA-256台帳）
-  platform/              母艦（講座に依存しない）
-    tokens/base.json     基本・意味トークン → CSS変数へ生成
-    css/  js/            共通部品（ES modules）
-    templates/           画面テンプレート
-  courses/WR-00/         講座データ（デザインと分離）
-    course.json          course_id, version, 章・lesson_id・原本参照・移行状態
-    tools.json           tool_id, 原本パス, 移行状態
-    help-cases.json      31ケース（原文、抽出元行番号つき）
-    roadmap.json         7日＋13週（原文）
-    theme.json           講座テーマ
-  build/                 抽出・生成スクリプト（冪等）
-  dist/                  生成物（購入者向けのみ。02-sales・05-quality・ZIPは入れない）
-  qa/                    基準台帳・照合結果・試験ログ・スクショ</pre>
-<ul><li>章数・レッスン数はコードに固定しない（<code>course.json</code> から描画）。別講座は <code>courses/XX-00/</code> を追加するだけ。</li>
-<li>本文は原本HTMLの <code>&lt;article&gt;</code> をそのまま切り出し、デザインだけ外側から当てる。文章をAIで生成・整形しない。</li>
-<li>保存キーは既存の <code>WR-00:</code> 名前空間を維持（講座間で混在させない）。</li></ul>
-<h3>5.2 原本の固定</h3>
-<p>作業フォルダを <code>git init</code> し、原本を初回コミット→ <code>phaseA</code> ブランチで作業。元ZIPは触りません。全ファイルのSHA-256、レッスンID、見出し、表・演習・機能の基準台帳を作成。</p>
-<h3>5.3 時間で壊れる物</h3>
-<p>localStorage（ブラウザー変更・履歴削除で消える→TXT書き出しを常設）。外部サービス依存なし。Playwrightのブラウザー版は固定。</p>
-<h3>5.4 調査で見つかった原本の差異（判断待ち）</h3>
-<div class="scroll"><table>
-<tr><th>#</th><th>差異</th><th>提案</th></tr>
-<tr><td>D1</td><td>第7章のコピー比較ケース（6問）と指標計算フォームはHTMLのみに存在し、MD原稿にはない（MDは「HTMLのコピー比較ラボで演習」と参照）</td><td>操作部はHTMLを正本、文章はMDと照合。差分は対応表に「HTML専用要素」として記録</td></tr>
-<tr><td>D2</td><td>第7章HTMLのフッターが「制作版 v0.7・制作本部レビュー前」、パッケージは v1.0-RC1</td><td>表示は変更せず、新UIではmanifestの版（1.0-RC1）を表示。旧フッター文言の扱いを要確認</td></tr>
-</table></div>
-
-<h2>6. 実装計画</h2>
-<div class="scroll"><table>
-<tr><th>段階</th><th>作業</th><th>完了条件</th></tr>
-<tr><td>0 固定</td><td>git初期化、原本解凍、SHA-256台帳、第7章の基準台帳（見出し48・表・details・ワーク・クイズ・ケース）</td><td>台帳がコミット済み</td></tr>
-<tr><td>1 基盤</td><td>トークン→CSS生成、AppShell・共通部品18、部品見本ページ</td><td>部品見本が390/1440pxで崩れない</td></tr>
-<tr><td>2 データ</td><td>course/tools/help-cases/roadmap の抽出スクリプト（原文一致を自動検査）</td><td>31ケース・13週・12章が原本と一致</td></tr>
-<tr><td>3 画面</td><td>①ホーム→②第7章→③演習ラボ→④実践支援→⑤行動管理（画面ごとにコミット）</td><td>各画面のルートが実動作</td></tr>
-<tr><td>4 検証</td><td>§7の自動・手動試験、スクショ撮影</td><td>試験ログ・未検証一覧</td></tr>
-<tr><td>5 提出</td><td>原本対応表、差分・欠落一覧、残課題、起動手順、更新版manifest、監査ページ</td><td>停止して監査・承認へ</td></tr>
-</table></div>
-<p><b>体制（LIGHTモード中心）：</b>司令塔＝Claude本体が実装。本物のサブエージェントは2回だけ（STANDARD）：段階3完了時に「教材保全監査役（原本との全文照合を独立確認）」、段階4で「UX・アクセシビリティ監査役（初心者視点・キーボード・390px）」。各1回、指摘のみ返す。</p>
-
-<h2>7. 品質検証計画</h2>
-<div class="scroll"><table>
-<tr><th>領域</th><th>方法</th><th>合格基準</th></tr>
-<tr><td>本文の完全性</td><td>Playwrightで描画後のDOM本文を抽出し、原本HTML本文・MD原稿と正規化比較（空白・記号の正規化のみ）</td><td>欠落0、差分は全件理由付き。文字数だけで合格にしない</td></tr>
-<tr><td>構造</td><td>見出し・lesson_id・表（行列数とセル文字）・details・ワーク欄・クイズ設問・ケース数の照合</td><td>基準台帳と完全一致</td></tr>
-<tr><td>原本保全</td><td>source/ のSHA-256再計算</td><td>全件一致</td></tr>
-<tr><td>表示</td><td>390/768/1440px、200%ズーム（AT02）</td><td>横はみ出しなし、表は局所スクロール</td></tr>
-<tr><td>操作</td><td>キーボード（AT03）、ラボの正常・空欄・境界値・リセット（AT04）、保存→再読込→TXT→消去（AT05）、クイズ（AT06）</td><td>実行時エラー・NaNなし、旧ラボと同一結果</td></tr>
-<tr><td>リンク</td><td>全ルートのリンク検査。内部資料（02-sales/05-quality）がdistにないこと</td><td>リンク切れ0、内部資料0</td></tr>
-<tr><td>アクセシビリティ</td><td>axe-core自動検査＋手動確認（AT11の一部）</td><td>重大違反0。スクリーンリーダー実機は<b>未検証</b>と記録</td></tr>
-<tr><td>未実施</td><td>AT01（購入者ZIP全体）、AT07〜AT10、AT12、Excel実機（AT08）</td><td>フェーズA対象外として「未検証」と明記</td></tr>
-</table></div>
-<h3>7.4 監査URLについて（要判断）</h3>
-<p>この計画書は教材本文を含まないため、URLで共有しても問題ありません。一方、<b>実装後の監査ページには第7章などのスクリーンショットが入ります</b>。指示書は「認証未実装の試作をインターネットへ公開しない」としています。推奨は、監査ページには<b>部品・レイアウトが分かる範囲のスクショ＋試験ログ＋対応表</b>だけを載せ、本文全文と試作サイト自体はローカルのみとする運用です。</p>
-
-<h2>8. 設計チェック（ai-system-design 運用ルール）</h2>
+<h2>提出物</h2>
 <ul>
-<li>成功は中身で確認：文字数でなくDOM本文の全文照合・構造照合で合格判定。</li>
-<li>練習場：<code>phaseA/</code> の作業コピーのみで作業し、原本ZIPは不変。</li>
-<li>完成画面で合意：本書の台割＋実装後スクショで承認を取る。</li>
-<li>戻せる作り：git管理、生成物は再生成可能、スクリプトは冪等。</li>
-<li>正本1つ：教材の正本は原本HTML/MD、写しはハッシュで照合。</li>
-<li>時間で壊れる物：localStorageの消失→書き出し常設（§5.3）。</li>
-<li>採用しないもの：ダークテーマ、ログイン・同期・分析、AIチューター、リーグ/XP、外部フォント（理由は各節）。</li>
+<li><a href="https://github.com/nukuisann-tech/wr00-phaseA-review/blob/main/reports/test-log.md">試験ログ</a>（AT01〜AT12との対応・未検証一覧つき）</li>
+<li><a href="https://github.com/nukuisann-tech/wr00-phaseA-review/blob/main/reports/source-mapping.md">原本対応表</a>（ファイル・第7章12節・31ケース・13週・60レッスン）</li>
+<li><a href="https://github.com/nukuisann-tech/wr00-phaseA-review/blob/main/reports/diff-and-gaps.md">差分・欠落一覧</a>（欠落0件、許可を求める差異P1〜P8、原本差異D1・D2）</li>
+<li><a href="https://github.com/nukuisann-tech/wr00-phaseA-review/blob/main/reports/phaseA-manifest.json">更新版manifest</a>／<a href="https://github.com/nukuisann-tech/wr00-phaseA-review/blob/main/design-reference-audit.md">デザイン参照分析</a>／<a href="plan.html">当初の計画書</a></li>
+<li>ソースコード：<a href="https://github.com/nukuisann-tech/wr00-phaseA-review/tree/main/source-code">source-code/</a>（build・platform・courses設定・qa）</li>
 </ul>
-<p class="meta">本書の参考サイト分析は2026-12-01時点の取得結果に基づく。実画面の視覚的分析は未実施。</p>
-</div>
-</div></div>
 
-</body></html>
+<h2>残課題</h2>
+<ul>
+<li>未検証：Safari・Firefox・実機スマホ、スクリーンリーダー、localStorage不可環境、file://、印刷（Chromiumのビューポート変更でのみ確認）。</li>
+<li>参考サイトは文章とHTML構造での分析のみ。実画面の視覚分析は未実施、Codecademyは403で未確認。</li>
+<li>未移行：序章・第1〜6・8〜12章・発展・総合実践・他14ラボ・テンプレート・Excel・AI資料（ホームと特典一覧で「未移行」と表示）。</li>
+<li>2つ目の講座での横展開は未試験（設定とテーマの差し替えで動く構造まで）。ダークテーマは未実装。</li>
+<li>学習記録は端末内のみ（ログイン・同期・計測なし）。</li>
+</ul>
+<p class="meta">作成：Claude Code（WR-00 母艦フェーズA）。教材の著作物を含むため、監査以外の目的で共有しないでください。</p>
+</div></body></html>
