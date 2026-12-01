@@ -1,0 +1,22 @@
+{
+ "course_id": "WR-00",
+ "course_version": "1.0-RC1",
+ "built": "2026-12-01T02:50:47.291Z",
+ "routes": [
+  "index.html",
+  "learn/WR-00-07.html",
+  "lab/WR-00-copy-lab.html",
+  "station/index.html",
+  "plan/index.html",
+  "system.html",
+  "unmigrated.html"
+ ],
+ "migrated": {
+  "index.html": "index.html",
+  "01-course/WR-00-07.html": "learn/WR-00-07.html",
+  "03-bonuses/tools/WR-00-copy-lab.html": "lab/WR-00-copy-lab.html",
+  "03-bonuses/quick-help.html": "station/index.html",
+  "03-bonuses/index.html": "station/index.html",
+  "01-course/index.html": "index.html"
+ }
+}

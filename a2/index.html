@@ -1,0 +1,69 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Phase A2 デザイン2案 比較</title>
+<style>
+:root{--ink:#172630;--paper:#F7F4ED;--line:#E0DDD3;--muted:#56636A;--copper:#7E5424;--teal:#1E4848}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:#25333B;font:16px/1.75 system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif}
+.w{max-width:1280px;margin:0 auto;padding:32px max(4vw,16px) 64px}a{color:var(--teal)}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:600;font-size:clamp(26px,3.4vw,38px);line-height:1.35;margin:0 0 10px}
+h2{font-size:21px;margin:44px 0 12px;padding-top:20px;border-top:1px solid var(--line)}h3{font-size:16px;margin:22px 0 8px}
+.lead{font-size:17px;max-width:860px}.meta{color:var(--muted);font-size:14px}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:14px 0}
+.links a{display:block;border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:#25333B;background:var(--paper)}
+.links a b{display:block;font-size:16px}.links a small{color:var(--muted);overflow-wrap:anywhere}
+.cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+.cmp figure{margin:0}.cmp figcaption{font-size:13px;font-weight:700;margin-bottom:4px}.cmp img{width:100%;border:1px solid var(--line);border-radius:8px;display:block}
+.sp .cmp{grid-template-columns:repeat(3,minmax(0,260px));justify-content:start}
+.box{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--paper)}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{background:var(--paper)}
+.scroll{overflow-x:auto}ol li,ul li{margin:6px 0}
+@media(max-width:760px){.cmp,.sp .cmp{grid-template-columns:1fr}}
+</style></head><body><div class="w">
+<p class="meta">WR-00 母艦 Phase A2｜デザイン刷新 2案の承認用｜2026-12-01｜ブランチ phase-a2-design</p>
+<h1>ホームと第7章を、2つの世界観で試作しました</h1>
+<p class="lead">業務ツールのような見た目から「自分の書斎へ戻るような学習アトリエ」へ。実際の教材（第7章全文）を使い、ホームと章扉を中心に2案を作りました。どちらも既存の32項目の試験に合格しています（本文の全文一致・演習の同一動作・原本ハッシュ不変を含む）。<b>どちらの案で5画面に展開するか、選んでください。</b></p>
+<div class="box"><b>推す案：案A（THE WRITING ATELIER）</b>　理由：①深いインクの主役面と象牙の紙面で「上質な専門書を開く」期待感が最も強く、MasterClassの暗い主役面の効果を学習画面に翻訳できている ②本文は明るい紙面のままなので長文の読みやすさを損なわない ③銅のアクセントが「錬金術」を抽象的に表し、ゲーム的にならない。案Bは情報の整理と緊張感に優れ、章番号の大きさで現在地が分かりやすいが、「通いたくなる温かさ」では案Aに劣ると判断しました。</div>
+
+<h2>実物を触る</h2>
+<div class="links">
+<a href="atelier/index.html"><b>案A：ホーム</b><small>https://nukuisann-tech.github.io/wr00-phaseA-review/a2/atelier/index.html</small></a>
+<a href="atelier/learn/WR-00-07.html"><b>案A：第7章</b><small>https://nukuisann-tech.github.io/wr00-phaseA-review/a2/atelier/learn/WR-00-07.html</small></a>
+<a href="editorial/index.html"><b>案B：ホーム</b><small>https://nukuisann-tech.github.io/wr00-phaseA-review/a2/editorial/index.html</small></a>
+<a href="editorial/learn/WR-00-07.html"><b>案B：第7章</b><small>https://nukuisann-tech.github.io/wr00-phaseA-review/a2/editorial/learn/WR-00-07.html</small></a>
+</div>
+<p class="meta">ホーム右上「デモ状態で表示」で、架空の学習記録（24日目・32/60完了・第7章読書中）が入った状態を確認できます。演習ラボ・実践支援・行動管理は承認後に新デザインへ展開します（今は共通シェルだけ新しく、中身は現行の形）。</p>
+
+<h2>比較｜ホーム（PC 1440px・デモ状態）</h2><div class="cmp"><figure><figcaption>現行（Before）</figcaption><a href="compare/index-pc-demo-before-full.png"><img loading="lazy" src="compare/index-pc-demo-before-full.png" alt="現行（Before） index pc demo"></a></figure><figure><figcaption>案A：THE WRITING ATELIER</figcaption><a href="compare/index-pc-demo-atelier-full.png"><img loading="lazy" src="compare/index-pc-demo-atelier-full.png" alt="案A：THE WRITING ATELIER index pc demo"></a></figure><figure><figcaption>案B：Modern Editorial</figcaption><a href="compare/index-pc-demo-editorial-full.png"><img loading="lazy" src="compare/index-pc-demo-editorial-full.png" alt="案B：Modern Editorial index pc demo"></a></figure></div>
+<h2>比較｜ホーム（PC・はじめての状態）</h2><div class="cmp"><figure><figcaption>現行（Before）</figcaption><a href="compare/index-pc-first-before-full.png"><img loading="lazy" src="compare/index-pc-first-before-full.png" alt="現行（Before） index pc first"></a></figure><figure><figcaption>案A：THE WRITING ATELIER</figcaption><a href="compare/index-pc-first-atelier-full.png"><img loading="lazy" src="compare/index-pc-first-atelier-full.png" alt="案A：THE WRITING ATELIER index pc first"></a></figure><figure><figcaption>案B：Modern Editorial</figcaption><a href="compare/index-pc-first-editorial-full.png"><img loading="lazy" src="compare/index-pc-first-editorial-full.png" alt="案B：Modern Editorial index pc first"></a></figure></div>
+<h2>比較｜第7章（PC・デモ状態）</h2><div class="cmp"><figure><figcaption>現行（Before）</figcaption><a href="compare/learn-WR-00-07-pc-demo-before-full.png"><img loading="lazy" src="compare/learn-WR-00-07-pc-demo-before-full.png" alt="現行（Before） learn-WR-00-07 pc demo"></a></figure><figure><figcaption>案A：THE WRITING ATELIER</figcaption><a href="compare/learn-WR-00-07-pc-demo-atelier-full.png"><img loading="lazy" src="compare/learn-WR-00-07-pc-demo-atelier-full.png" alt="案A：THE WRITING ATELIER learn-WR-00-07 pc demo"></a></figure><figure><figcaption>案B：Modern Editorial</figcaption><a href="compare/learn-WR-00-07-pc-demo-editorial-full.png"><img loading="lazy" src="compare/learn-WR-00-07-pc-demo-editorial-full.png" alt="案B：Modern Editorial learn-WR-00-07 pc demo"></a></figure></div>
+<div class="sp"><h2>比較｜スマホ 390px</h2>
+<h3>ホーム（はじめての状態）</h3><div class="cmp"><figure><figcaption>現行（Before）</figcaption><a href="compare/index-sp-first-before.png"><img loading="lazy" src="compare/index-sp-first-before.png" alt="現行（Before） index sp first"></a></figure><figure><figcaption>案A：THE WRITING ATELIER</figcaption><a href="compare/index-sp-first-atelier.png"><img loading="lazy" src="compare/index-sp-first-atelier.png" alt="案A：THE WRITING ATELIER index sp first"></a></figure><figure><figcaption>案B：Modern Editorial</figcaption><a href="compare/index-sp-first-editorial.png"><img loading="lazy" src="compare/index-sp-first-editorial.png" alt="案B：Modern Editorial index sp first"></a></figure></div>
+<h3>ホーム（デモ状態）</h3><div class="cmp"><figure><figcaption>現行（Before）</figcaption><a href="compare/index-sp-demo-before.png"><img loading="lazy" src="compare/index-sp-demo-before.png" alt="現行（Before） index sp demo"></a></figure><figure><figcaption>案A：THE WRITING ATELIER</figcaption><a href="compare/index-sp-demo-atelier.png"><img loading="lazy" src="compare/index-sp-demo-atelier.png" alt="案A：THE WRITING ATELIER index sp demo"></a></figure><figure><figcaption>案B：Modern Editorial</figcaption><a href="compare/index-sp-demo-editorial.png"><img loading="lazy" src="compare/index-sp-demo-editorial.png" alt="案B：Modern Editorial index sp demo"></a></figure></div>
+<h3>第7章（デモ状態）</h3><div class="cmp"><figure><figcaption>現行（Before）</figcaption><a href="compare/learn-WR-00-07-sp-demo-before.png"><img loading="lazy" src="compare/learn-WR-00-07-sp-demo-before.png" alt="現行（Before） learn-WR-00-07 sp demo"></a></figure><figure><figcaption>案A：THE WRITING ATELIER</figcaption><a href="compare/learn-WR-00-07-sp-demo-atelier.png"><img loading="lazy" src="compare/learn-WR-00-07-sp-demo-atelier.png" alt="案A：THE WRITING ATELIER learn-WR-00-07 sp demo"></a></figure><figure><figcaption>案B：Modern Editorial</figcaption><a href="compare/learn-WR-00-07-sp-demo-editorial.png"><img loading="lazy" src="compare/learn-WR-00-07-sp-demo-editorial.png" alt="案B：Modern Editorial learn-WR-00-07 sp demo"></a></figure></div>
+<h3>第7章（はじめての状態）</h3><div class="cmp"><figure><figcaption>現行（Before）</figcaption><a href="compare/learn-WR-00-07-sp-first-before.png"><img loading="lazy" src="compare/learn-WR-00-07-sp-first-before.png" alt="現行（Before） learn-WR-00-07 sp first"></a></figure><figure><figcaption>案A：THE WRITING ATELIER</figcaption><a href="compare/learn-WR-00-07-sp-first-atelier.png"><img loading="lazy" src="compare/learn-WR-00-07-sp-first-atelier.png" alt="案A：THE WRITING ATELIER learn-WR-00-07 sp first"></a></figure><figure><figcaption>案B：Modern Editorial</figcaption><a href="compare/learn-WR-00-07-sp-first-editorial.png"><img loading="lazy" src="compare/learn-WR-00-07-sp-first-editorial.png" alt="案B：Modern Editorial learn-WR-00-07 sp first"></a></figure></div></div>
+
+<h2>何を変えたか</h2>
+<ul>
+<li><b>ホーム</b>：主役を「今日の一手」のヒーロー1つに絞り、自作の編集机アートを添えた。下に性格の違う3つの入口（前回の続き／15分だけ練習／困りごと検索）。12章を4段階の「学びの道筋」で見せ、完了・読書中・未移行を形と言葉で表示。進捗の数字は「作品棚」（完了した章の完成物）の下に補助として置いた。</li>
+<li><b>はじめての状態</b>：開始日の設定を強制せず、主ボタンは「第7章を読む」、計画は副リンク。計画あり・再開時は従来どおり「今週のタスク」が主役（主ボタンは常に1つ）。</li>
+<li><b>第7章</b>：章扉（章番号・正式タイトル・到達目標〈本文の原文を引用〉・学習目安・章カバー・5レッスンの状態）。本文は役割別に見分けられる部品にした（レッスン見出し、実践、要点〈「到達目標：」等の太字始まり段落〉、表、模範解答）。レッスン末尾に「実践をもう一度見る」「完了」。本文の文字は1字も変えていない。</li>
+<li><b>共通</b>：自作の印章ロゴ、明朝の見出し、受講者の常設ナビから開発用項目（デザインシステム・移行状況）を外してフッターのレビュー用リンクへ。デモ表示を小さく。</li>
+<li><b>アート</b>：すべて自作SVG（編集机・第7章カバー・天秤・4段階のモチーフ・印章）。画像内に文字なし、色は講座テーマから読み込むので2案で同じ絵を色違いで使える。他社の画像・ロゴは不使用。</li>
+</ul>
+
+<h2>参考サイトの視覚分析</h2>
+<p>MasterClass・Domestika・Brilliant（主参照）とDuolingo・Readwise・Linear・GitBook・Notionを実ブラウザで表示しキャプチャして分析しました。他社の画面画像は内部分析専用のため公開していません。分析内容：<a href="https://github.com/nukuisann-tech/wr00-phaseA-review/blob/main/a2/reference-audit.md">reference-audit.md</a></p>
+
+<h2>試験</h2>
+<div class="scroll"><table><tr><th>案</th><th>既存32試験</th><th>主な確認</th></tr>
+<tr><td>案A</td><td>32/32 PASS</td><td rowspan="2">第7章・ラボ本文の全文一致、MD670ブロック含有、表466+27セル、8ケース・A/B計算・5問クイズ・10欄ワークが原本と同一、31件・13週・7日・60索引、保存/再読込/TXT/消去、デモ分離、390/768/1440/200%ではみ出しなし、キーボード、axe-core重大違反0、リンク切れ0、原本173ファイルのハッシュ不変</td></tr>
+<tr><td>案B</td><td>32/32 PASS</td></tr></table></div>
+<p class="meta">320px幅・色対の実測一覧・Safari/Firefox/実機・読み上げ・印刷・表示速度は、承認後の5画面展開時にA2追加試験として実施します（現時点では未実施）。</p>
+
+<h2>判断してほしいこと</h2>
+<ol>
+<li><b>どちらの案で5画面に展開するか</b>（推す案：案A）。部分的な好み（例：案Aの章扉に案Bの大きな章番号）があれば一言ください。2案を混ぜ合わせることはせず、選んだ案の中で調整します。</li>
+<li><b>4段階の名前</b>（理解・設計／表現／販売・伝達／改善・自走）。指示書の仮案のままです。</li>
+<li><b>演習ラボの初期表示</b>：推奨どおり「1ケースずつ」を初期表示にしてよいか（ホームの「15分だけ練習」からは既に1ケースずつで開きます）。</li>
+<li><b>原本差異D1・D2とP1〜P8</b>：監査推奨（D1＝MDの文章とHTML固有機能の両方を維持、D2＝manifestのv1.0-RC1を正、旧フッターv0.7は監査記録に残す）で確定してよいか。</li>
+</ol>
+<p class="meta">公開範囲：所有者の指示により、デザイン合格まで現行どおり公開を継続。合格後に非公開化・公開停止の手順へ進みます。</p>
+</div></body></html>

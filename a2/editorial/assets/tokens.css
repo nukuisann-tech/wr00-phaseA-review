@@ -1,0 +1,14 @@
+:root{
+--ink:#14213D;--paper:#FFFFFF;--white:#FFFFFF;--accent:#1F3A68;--gold:#B3341F;--muted:#5B6472;--line:#D9DDE4;--focus:#B3341F;
+--accent-soft:color-mix(in srgb,#1F3A68 9%,#FFFFFF);--gold-soft:color-mix(in srgb,#B3341F 9%,#FFFFFF);--line-soft:color-mix(in srgb,#D9DDE4 70%,#FFFFFF);
+--bg-app:var(--paper);--bg-surface:var(--white);--bg-nav:var(--paper);--text:var(--ink);--text-muted:var(--muted);--border:var(--line);--primary:var(--accent);--highlight:var(--gold);--focus-ring:var(--focus);
+--text:#1A1F2B;--copper-text:#B3341F;--on-dark:#FFFFFF;--on-dark-muted:#C5CCDA;--copper-on-dark:#F2A08F;
+--stage-1:#1F3A68;--stage-2:#1F3A68;--stage-3:#1F3A68;--stage-4:#1F3A68;
+--artd-bg:#F1F3F7;--artd-paper:#FFFFFF;--artd-paper2:#E4E8F0;--artd-ink:#14213D;--artd-accent:#B3341F;--artd-line:#9AA3B5;--artd-glow:#C9D5EA;
+--artl-bg:#F1F3F7;--artl-paper:#FFFFFF;--artl-paper2:#E4E8F0;--artl-ink:#14213D;--artl-accent:#B3341F;--artl-line:#9AA3B5;--artl-glow:#C9D5EA;
+--s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:64px;
+--r-s:6px;--r-m:10px;--r-l:14px;--r-pill:999px;
+--font:system-ui, -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", Meiryo, sans-serif;--font-display:"Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", "Noto Serif CJK JP", serif;--reading:17px;--reading-mobile:16px;--reading-leading:1.9;--ui:14px;--note:13px;
+--h1:clamp(26px, 3.2vw, 34px);--h2:clamp(21px, 2.4vw, 25px);--h3:19px;--h4:17px;
+--sidebar:248px;--reading-w:760px;--toc:240px;--content-max:1160px;--topbar:56px;--tabbar:64px;
+}
