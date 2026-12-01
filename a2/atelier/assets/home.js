@@ -74,5 +74,5 @@
 
   // 演習ラボの要約
   const lab = (s.lab && s.lab.copy) || {}; const judged = Object.keys(lab).length;
-  if (judged) $('[data-lab-summary]').textContent = `判定済み ${judged}/${data.labCases}（推奨案と一致 ${Object.values(lab).filter((v) => v === 'match').length}）`;
+  if (judged) $('[data-lab-summary]').textContent = `コピー比較ラボ：判定済み ${judged}/${data.labCases}（推奨案と一致 ${Object.values(lab).filter((v) => v === 'match').length}）`;
 })();
